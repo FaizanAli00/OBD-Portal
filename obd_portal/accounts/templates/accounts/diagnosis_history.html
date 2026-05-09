@@ -1,0 +1,183 @@
+{% extends 'accounts/base.html' %}
+
+{% block content %}
+<div class="min-h-screen bg-gray-950 text-white py-10 px-4">
+
+    <div class="max-w-6xl mx-auto">
+
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <h1 class="text-4xl font-bold text-cyan-400 mb-2">
+                AI Diagnosis History
+            </h1>
+            <p class="text-gray-400">
+                Search, manage and download your previous vehicle diagnoses.
+            </p>
+        </div>
+
+        <!-- Search -->
+        <form method="GET" class="mb-8">
+            <div class="flex gap-3">
+                <input type="text"
+                       name="search"
+                       value="{{ search }}"
+                       placeholder="Search by reg no, issue, diagnosis..."
+                       class="w-full px-4 py-3 rounded-lg bg-gray-900 border border-gray-700
+                              text-white focus:outline-none focus:ring-2 focus:ring-cyan-400">
+
+                <button type="submit"
+                        class="px-6 py-3 rounded-lg bg-cyan-500 hover:bg-cyan-400
+                               text-black font-bold">
+                    Search
+                </button>
+            </div>
+        </form>
+
+        <!-- Cards -->
+        {% if history %}
+        <div class="grid gap-6 md:grid-cols-2">
+
+            {% for item in history %}
+            <div class="bg-gradient-to-br from-gray-900 to-gray-800
+                        border border-gray-700 rounded-xl p-6 shadow-lg">
+
+                <!-- Top -->
+                <div class="flex justify-between items-start mb-4">
+                    <div>
+                        <p class="text-xs uppercase tracking-[0.2em] text-gray-400">
+                            Vehicle
+                        </p>
+
+                        <h2 class="text-2xl font-bold text-cyan-400">
+                            {{ item.reg_no }}
+                        </h2>
+                    </div>
+
+                    <p class="text-sm text-gray-400">
+                        {{ item.created_at|date:"d M Y - h:i A" }}
+                    </p>
+                </div>
+
+                <!-- Problem -->
+                <div class="mb-4">
+                    <p class="text-sm text-gray-400 mb-1">
+                        Problem
+                    </p>
+
+                    <p class="text-white">
+                        {{ item.query }}
+                    </p>
+                </div>
+
+                <!-- Short AI Response -->
+                <div class="mb-5">
+                    <p class="text-sm text-gray-400 mb-1">
+                        AI Diagnosis
+                    </p>
+
+                    <div class="text-gray-200 whitespace-pre-line leading-7">
+                        {{ item.ai_response|truncatechars:220 }}
+                    </div>
+                </div>
+
+                <!-- Buttons -->
+                <div class="flex flex-wrap gap-3">
+
+                    <!-- Delete -->
+                    <a href="{% url 'delete_history' item.id %}"
+                       onclick="return confirm('Delete this record?')"
+                       class="px-4 py-2 rounded-lg bg-red-500 hover:bg-red-400
+                              text-white text-sm font-semibold">
+                        Delete
+                    </a>
+
+                    <!-- Download PDF -->
+                    <a href="{% url 'download_report' item.id %}"
+                       class="px-4 py-2 rounded-lg bg-cyan-500 hover:bg-cyan-400
+                              text-black text-sm font-semibold">
+                        Download PDF
+                    </a>
+
+                    <!-- Full Details -->
+                    <button
+                        onclick="openModal(`{{ item.ai_response|escapejs }}`)"
+                        class="px-4 py-2 rounded-lg bg-green-500 hover:bg-green-400
+                               text-black text-sm font-semibold">
+                        See Full Details
+                    </button>
+
+                </div>
+
+            </div>
+            {% endfor %}
+
+        </div>
+
+        {% else %}
+        <div class="bg-gray-900 border border-gray-800 rounded-xl p-8 text-center">
+            <p class="text-gray-400 text-lg">
+                No diagnosis history found.
+            </p>
+        </div>
+        {% endif %}
+
+    </div>
+</div>
+
+<!-- Modal -->
+<div id="detailsModal"
+     class="fixed inset-0 bg-black/70 hidden items-center justify-center z-50 px-4">
+
+    <div class="bg-gray-900 w-full max-w-3xl rounded-xl p-6 border border-gray-700">
+
+        <!-- Top -->
+        <div class="flex justify-between items-center mb-4">
+
+            <h2 class="text-2xl font-bold text-cyan-400">
+                Full AI Diagnosis
+            </h2>
+
+            <button onclick="closeModal()"
+                    class="text-red-400 text-2xl font-bold hover:text-red-300">
+                ✕
+            </button>
+
+        </div>
+
+        <!-- Content -->
+        <div id="modalContent"
+             class="text-gray-200 whitespace-pre-line leading-7
+                    max-h-[500px] overflow-y-auto pr-2">
+        </div>
+
+        <!-- Bottom -->
+        <div class="mt-6 text-right">
+
+            <button onclick="closeModal()"
+                    class="px-5 py-2 rounded-lg bg-cyan-500 hover:bg-cyan-400
+                           text-black font-semibold">
+                Close
+            </button>
+
+        </div>
+
+    </div>
+</div>
+
+<script>
+function openModal(text) {
+    document.getElementById("modalContent").innerText = text;
+
+    const modal = document.getElementById("detailsModal");
+    modal.classList.remove("hidden");
+    modal.classList.add("flex");
+}
+
+function closeModal() {
+    const modal = document.getElementById("detailsModal");
+    modal.classList.add("hidden");
+    modal.classList.remove("flex");
+}
+</script>
+
+{% endblock %}

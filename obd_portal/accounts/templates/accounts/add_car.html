@@ -1,0 +1,94 @@
+{% extends 'accounts/base.html' %}
+
+{% block content %}
+<div class="min-h-[calc(100vh-56px)] flex items-center justify-center bg-gray-950 text-white px-4 py-10">
+    <div class="w-full max-w-lg bg-gradient-to-br from-gray-900/90 to-gray-800/85
+                backdrop-blur-lg border border-gray-700/60 rounded-2xl p-8 shadow-2xl">
+
+        <h2 class="text-2xl md:text-3xl font-bold text-center mb-2">
+            Add New <span class="text-cyan-400">Car</span>
+        </h2>
+        <p class="text-xs text-center text-gray-400 mb-6">
+            Link your vehicle with your account and choose a mechanic who will monitor this car.
+        </p>
+
+        <!-- Owner email display -->
+        <div class="mb-4 text-xs text-gray-300">
+            <span class="font-semibold text-gray-200">Owner Email:</span>
+            {{ request.session.user_email }}
+        </div>
+
+        <form method="post" class="space-y-5">
+            {% csrf_token %}
+
+            <div>
+                <label class="block text-sm text-gray-300 mb-1">Registration Number (Reg No)</label>
+                <input type="text" name="reg_no" required
+                       placeholder="e.g. LEB-1234"
+                       class="w-full px-4 py-2 rounded-lg bg-gray-800 border border-gray-700
+                              focus:outline-none focus:ring-2 focus:ring-cyan-400 text-white">
+            </div>
+
+            <div>
+                <label class="block text-sm text-gray-300 mb-1">Car Maker</label>
+                <input type="text" name="car_maker" required
+                       placeholder="e.g. Toyota, Honda, Suzuki"
+                       class="w-full px-4 py-2 rounded-lg bg-gray-800 border border-gray-700
+                              focus:outline-none focus:ring-2 focus:ring-cyan-400 text-white">
+            </div>
+
+            <div>
+                <label class="block text-sm text-gray-300 mb-1">Car Name</label>
+                <input type="text" name="car_name" required
+                       placeholder="e.g. Corolla, Civic, Alto"
+                       class="w-full px-4 py-2 rounded-lg bg-gray-800 border border-gray-700
+                              focus:outline-none focus:ring-2 focus:ring-cyan-400 text-white">
+            </div>
+
+            <div>
+                <label class="block text-sm text-gray-300 mb-1">Car Model / Variant</label>
+                <input type="text" name="car_model" required
+                       placeholder="e.g. XLi, GLi, VTi"
+                       class="w-full px-4 py-2 rounded-lg bg-gray-800 border border-gray-700
+                              focus:outline-none focus:ring-2 focus:ring-cyan-400 text-white">
+            </div>
+
+            <div>
+                <label class="block text-sm text-gray-300 mb-1">Year (optional)</label>
+                <input type="number" name="year"
+                       placeholder="e.g. 2018"
+                       class="w-full px-4 py-2 rounded-lg bg-gray-800 border border-gray-700
+                              focus:outline-none focus:ring-2 focus:ring-cyan-400 text-white">
+            </div>
+
+            <div>
+                <label class="block text-sm text-gray-300 mb-1">Select Mechanic</label>
+                <select name="mechanic_email" required
+                        class="w-full px-4 py-2 rounded-lg bg-gray-800 border border-gray-700
+                               focus:outline-none focus:ring-2 focus:ring-cyan-400 text-white">
+                    <option value="">Choose available mechanic</option>
+                    {% for m in mechanics %}
+                        <option value="{{ m.email }}">
+                            {{ m.username }} — {{ m.years_experience }} yrs exp, cars: {{ m.cars_attached }}/7
+                        </option>
+                    {% endfor %}
+                </select>
+                <p class="mt-1 text-[11px] text-gray-400">
+                    Only mechanics with less than 7 cars are shown here.
+                </p>
+            </div>
+
+            <button type="submit"
+                    class="w-full py-2 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-black
+                           font-semibold shadow-md shadow-cyan-500/20">
+                Save Car
+            </button>
+
+            <a href="{% url 'dashboard' %}"
+               class="block text-center mt-3 text-sm text-gray-400 hover:text-cyan-300">
+                ← Back to Dashboard
+            </a>
+        </form>
+    </div>
+</div>
+{% endblock %}

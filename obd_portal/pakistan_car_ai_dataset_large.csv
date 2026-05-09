@@ -1,0 +1,121 @@
+problem,car_maker,car_model,possible_causes,solution,severity,parts_cost,labor_cost,min_price,max_price
+engine overheating,Suzuki,Alto,"Low coolant, Radiator blockage, Thermostat failure, Cooling fan issue","Inspect radiator, coolant and thermostat",high,5147,2206,7354,28971
+battery dead,Suzuki,Alto,"Weak battery, Alternator issue, Loose terminals",Replace battery and inspect alternator,low,6881,2949,9830,28054
+ac not cooling,Suzuki,Alto,"Low AC gas, Compressor issue, Blocked condenser",Refill AC gas and inspect compressor,medium,5239,2245,7485,39597
+brakes not working,Suzuki,Alto,"Brake oil leakage, Worn brake pads, Master cylinder issue",Inspect brake system and replace damaged parts,critical,6580,2820,9401,40171
+engine knocking,Suzuki,Alto,"Low engine oil, Damaged pistons, Poor fuel quality",Inspect engine internally and replace damaged components,critical,15783,6764,22548,91976
+gear slipping,Suzuki,Alto,"Transmission oil issue, Worn clutch plates, Gearbox damage",Inspect gearbox and transmission oil,critical,15496,6641,22138,96485
+steering hard,Suzuki,Alto,"Low steering fluid, Steering pump issue, Belt damage",Inspect steering system and refill fluid,medium,4790,2053,6844,24454
+fuel consumption high,Suzuki,Alto,"Dirty injectors, Sensor malfunction, Clogged air filter",Clean injectors and inspect sensors,low,3113,1334,4448,17227
+engine overheating,Suzuki,Cultus,"Low coolant, Radiator blockage, Thermostat failure, Cooling fan issue","Inspect radiator, coolant and thermostat",high,5445,2333,7779,35924
+battery dead,Suzuki,Cultus,"Weak battery, Alternator issue, Loose terminals",Replace battery and inspect alternator,low,6983,2992,9976,25823
+ac not cooling,Suzuki,Cultus,"Low AC gas, Compressor issue, Blocked condenser",Refill AC gas and inspect compressor,medium,5567,2386,7954,41243
+brakes not working,Suzuki,Cultus,"Brake oil leakage, Worn brake pads, Master cylinder issue",Inspect brake system and replace damaged parts,critical,6661,2854,9516,38622
+engine knocking,Suzuki,Cultus,"Low engine oil, Damaged pistons, Poor fuel quality",Inspect engine internally and replace damaged components,critical,16064,6884,22949,87302
+gear slipping,Suzuki,Cultus,"Transmission oil issue, Worn clutch plates, Gearbox damage",Inspect gearbox and transmission oil,critical,15126,6482,21609,94449
+steering hard,Suzuki,Cultus,"Low steering fluid, Steering pump issue, Belt damage",Inspect steering system and refill fluid,medium,2953,1265,4219,26650
+fuel consumption high,Suzuki,Cultus,"Dirty injectors, Sensor malfunction, Clogged air filter",Clean injectors and inspect sensors,low,2525,1082,3608,22545
+engine overheating,Suzuki,Wagon R,"Low coolant, Radiator blockage, Thermostat failure, Cooling fan issue","Inspect radiator, coolant and thermostat",high,5165,2213,7379,36884
+battery dead,Suzuki,Wagon R,"Weak battery, Alternator issue, Loose terminals",Replace battery and inspect alternator,low,7356,3152,10509,27020
+ac not cooling,Suzuki,Wagon R,"Low AC gas, Compressor issue, Blocked condenser",Refill AC gas and inspect compressor,medium,5583,2393,7977,38568
+brakes not working,Suzuki,Wagon R,"Brake oil leakage, Worn brake pads, Master cylinder issue",Inspect brake system and replace damaged parts,critical,7666,3285,10952,44570
+engine knocking,Suzuki,Wagon R,"Low engine oil, Damaged pistons, Poor fuel quality",Inspect engine internally and replace damaged components,critical,15656,6709,22366,88466
+gear slipping,Suzuki,Wagon R,"Transmission oil issue, Worn clutch plates, Gearbox damage",Inspect gearbox and transmission oil,critical,14634,6271,20906,99241
+steering hard,Suzuki,Wagon R,"Low steering fluid, Steering pump issue, Belt damage",Inspect steering system and refill fluid,medium,3707,1589,5297,24466
+fuel consumption high,Suzuki,Wagon R,"Dirty injectors, Sensor malfunction, Clogged air filter",Clean injectors and inspect sensors,low,3151,1350,4502,23007
+engine overheating,Suzuki,Swift,"Low coolant, Radiator blockage, Thermostat failure, Cooling fan issue","Inspect radiator, coolant and thermostat",high,5144,2204,7349,36337
+battery dead,Suzuki,Swift,"Weak battery, Alternator issue, Loose terminals",Replace battery and inspect alternator,low,5796,2484,8280,30979
+ac not cooling,Suzuki,Swift,"Low AC gas, Compressor issue, Blocked condenser",Refill AC gas and inspect compressor,medium,5599,2399,7999,33147
+brakes not working,Suzuki,Swift,"Brake oil leakage, Worn brake pads, Master cylinder issue",Inspect brake system and replace damaged parts,critical,5658,2424,8083,43711
+engine knocking,Suzuki,Swift,"Low engine oil, Damaged pistons, Poor fuel quality",Inspect engine internally and replace damaged components,critical,14207,6089,20297,84132
+gear slipping,Suzuki,Swift,"Transmission oil issue, Worn clutch plates, Gearbox damage",Inspect gearbox and transmission oil,critical,14721,6309,21031,98332
+steering hard,Suzuki,Swift,"Low steering fluid, Steering pump issue, Belt damage",Inspect steering system and refill fluid,medium,3364,1441,4806,29490
+fuel consumption high,Suzuki,Swift,"Dirty injectors, Sensor malfunction, Clogged air filter",Clean injectors and inspect sensors,low,2697,1156,3854,21303
+engine overheating,Honda,Civic,"Low coolant, Radiator blockage, Thermostat failure, Cooling fan issue","Inspect radiator, coolant and thermostat",high,6460,2768,9229,34871
+battery dead,Honda,Civic,"Weak battery, Alternator issue, Loose terminals",Replace battery and inspect alternator,low,6947,2977,9925,27573
+ac not cooling,Honda,Civic,"Low AC gas, Compressor issue, Blocked condenser",Refill AC gas and inspect compressor,medium,4268,1829,6098,40284
+brakes not working,Honda,Civic,"Brake oil leakage, Worn brake pads, Master cylinder issue",Inspect brake system and replace damaged parts,critical,6488,2780,9269,40668
+engine knocking,Honda,Civic,"Low engine oil, Damaged pistons, Poor fuel quality",Inspect engine internally and replace damaged components,critical,15404,6602,22007,91293
+gear slipping,Honda,Civic,"Transmission oil issue, Worn clutch plates, Gearbox damage",Inspect gearbox and transmission oil,critical,15931,6828,22760,101445
+steering hard,Honda,Civic,"Low steering fluid, Steering pump issue, Belt damage",Inspect steering system and refill fluid,medium,4829,2069,6899,24385
+fuel consumption high,Honda,Civic,"Dirty injectors, Sensor malfunction, Clogged air filter",Clean injectors and inspect sensors,low,2223,952,3176,15648
+engine overheating,Honda,City,"Low coolant, Radiator blockage, Thermostat failure, Cooling fan issue","Inspect radiator, coolant and thermostat",high,6459,2768,9228,36873
+battery dead,Honda,City,"Weak battery, Alternator issue, Loose terminals",Replace battery and inspect alternator,low,6631,2841,9473,26303
+ac not cooling,Honda,City,"Low AC gas, Compressor issue, Blocked condenser",Refill AC gas and inspect compressor,medium,5097,2184,7282,37646
+brakes not working,Honda,City,"Brake oil leakage, Worn brake pads, Master cylinder issue",Inspect brake system and replace damaged parts,critical,7627,3269,10897,43392
+engine knocking,Honda,City,"Low engine oil, Damaged pistons, Poor fuel quality",Inspect engine internally and replace damaged components,critical,14481,6206,20688,85454
+gear slipping,Honda,City,"Transmission oil issue, Worn clutch plates, Gearbox damage",Inspect gearbox and transmission oil,critical,15035,6443,21479,98041
+steering hard,Honda,City,"Low steering fluid, Steering pump issue, Belt damage",Inspect steering system and refill fluid,medium,4524,1938,6463,24118
+fuel consumption high,Honda,City,"Dirty injectors, Sensor malfunction, Clogged air filter",Clean injectors and inspect sensors,low,3869,1658,5528,19084
+engine overheating,Toyota,Corolla,"Low coolant, Radiator blockage, Thermostat failure, Cooling fan issue","Inspect radiator, coolant and thermostat",high,5131,2199,7330,32996
+battery dead,Toyota,Corolla,"Weak battery, Alternator issue, Loose terminals",Replace battery and inspect alternator,low,7165,3071,10237,28388
+ac not cooling,Toyota,Corolla,"Low AC gas, Compressor issue, Blocked condenser",Refill AC gas and inspect compressor,medium,5589,2395,7985,38597
+brakes not working,Toyota,Corolla,"Brake oil leakage, Worn brake pads, Master cylinder issue",Inspect brake system and replace damaged parts,critical,7450,3192,10643,38542
+engine knocking,Toyota,Corolla,"Low engine oil, Damaged pistons, Poor fuel quality",Inspect engine internally and replace damaged components,critical,14961,6412,21374,91308
+gear slipping,Toyota,Corolla,"Transmission oil issue, Worn clutch plates, Gearbox damage",Inspect gearbox and transmission oil,critical,14465,6199,20665,95613
+steering hard,Toyota,Corolla,"Low steering fluid, Steering pump issue, Belt damage",Inspect steering system and refill fluid,medium,2864,1227,4092,25418
+fuel consumption high,Toyota,Corolla,"Dirty injectors, Sensor malfunction, Clogged air filter",Clean injectors and inspect sensors,low,3648,1563,5212,21427
+engine overheating,Toyota,Yaris,"Low coolant, Radiator blockage, Thermostat failure, Cooling fan issue","Inspect radiator, coolant and thermostat",high,5432,2328,7760,33280
+battery dead,Toyota,Yaris,"Weak battery, Alternator issue, Loose terminals",Replace battery and inspect alternator,low,5982,2564,8547,30739
+ac not cooling,Toyota,Yaris,"Low AC gas, Compressor issue, Blocked condenser",Refill AC gas and inspect compressor,medium,3600,1543,5144,40596
+brakes not working,Toyota,Yaris,"Brake oil leakage, Worn brake pads, Master cylinder issue",Inspect brake system and replace damaged parts,critical,5845,2505,8351,39849
+engine knocking,Toyota,Yaris,"Low engine oil, Damaged pistons, Poor fuel quality",Inspect engine internally and replace damaged components,critical,15896,6812,22709,90782
+gear slipping,Toyota,Yaris,"Transmission oil issue, Worn clutch plates, Gearbox damage",Inspect gearbox and transmission oil,critical,15172,6502,21675,97600
+steering hard,Toyota,Yaris,"Low steering fluid, Steering pump issue, Belt damage",Inspect steering system and refill fluid,medium,4083,1749,5833,29525
+fuel consumption high,Toyota,Yaris,"Dirty injectors, Sensor malfunction, Clogged air filter",Clean injectors and inspect sensors,low,3088,1323,4412,15231
+engine overheating,Toyota,Aqua,"Low coolant, Radiator blockage, Thermostat failure, Cooling fan issue","Inspect radiator, coolant and thermostat",high,6155,2637,8793,34479
+battery dead,Toyota,Aqua,"Weak battery, Alternator issue, Loose terminals",Replace battery and inspect alternator,low,6871,2944,9816,27815
+ac not cooling,Toyota,Aqua,"Low AC gas, Compressor issue, Blocked condenser",Refill AC gas and inspect compressor,medium,4776,2046,6823,35434
+brakes not working,Toyota,Aqua,"Brake oil leakage, Worn brake pads, Master cylinder issue",Inspect brake system and replace damaged parts,critical,5933,2542,8476,44673
+engine knocking,Toyota,Aqua,"Low engine oil, Damaged pistons, Poor fuel quality",Inspect engine internally and replace damaged components,critical,14219,6093,20313,84006
+gear slipping,Toyota,Aqua,"Transmission oil issue, Worn clutch plates, Gearbox damage",Inspect gearbox and transmission oil,critical,14769,6330,21100,96657
+steering hard,Toyota,Aqua,"Low steering fluid, Steering pump issue, Belt damage",Inspect steering system and refill fluid,medium,3724,1596,5321,28063
+fuel consumption high,Toyota,Aqua,"Dirty injectors, Sensor malfunction, Clogged air filter",Clean injectors and inspect sensors,low,4186,1794,5981,17591
+engine overheating,Toyota,Prius,"Low coolant, Radiator blockage, Thermostat failure, Cooling fan issue","Inspect radiator, coolant and thermostat",high,9873,4231,14105,48545
+battery dead,Toyota,Prius,"Weak battery, Alternator issue, Loose terminals",Replace battery and inspect alternator,low,11263,4827,16090,44908
+ac not cooling,Toyota,Prius,"Low AC gas, Compressor issue, Blocked condenser",Refill AC gas and inspect compressor,medium,7543,3232,10776,57988
+brakes not working,Toyota,Prius,"Brake oil leakage, Worn brake pads, Master cylinder issue",Inspect brake system and replace damaged parts,critical,11402,4886,16289,69183
+engine knocking,Toyota,Prius,"Low engine oil, Damaged pistons, Poor fuel quality",Inspect engine internally and replace damaged components,critical,26462,11340,37803,148314
+gear slipping,Toyota,Prius,"Transmission oil issue, Worn clutch plates, Gearbox damage",Inspect gearbox and transmission oil,critical,27240,11674,38915,173755
+steering hard,Toyota,Prius,"Low steering fluid, Steering pump issue, Belt damage",Inspect steering system and refill fluid,medium,5415,2320,7736,42504
+fuel consumption high,Toyota,Prius,"Dirty injectors, Sensor malfunction, Clogged air filter",Clean injectors and inspect sensors,low,5538,2373,7912,29241
+engine overheating,Toyota,Fortuner,"Low coolant, Radiator blockage, Thermostat failure, Cooling fan issue","Inspect radiator, coolant and thermostat",high,10093,4325,14419,55912
+battery dead,Toyota,Fortuner,"Weak battery, Alternator issue, Loose terminals",Replace battery and inspect alternator,low,10690,4581,15272,39744
+ac not cooling,Toyota,Fortuner,"Low AC gas, Compressor issue, Blocked condenser",Refill AC gas and inspect compressor,medium,7177,3076,10254,61561
+brakes not working,Toyota,Fortuner,"Brake oil leakage, Worn brake pads, Master cylinder issue",Inspect brake system and replace damaged parts,critical,12044,5161,17206,70897
+engine knocking,Toyota,Fortuner,"Low engine oil, Damaged pistons, Poor fuel quality",Inspect engine internally and replace damaged components,critical,26845,11505,38351,149557
+gear slipping,Toyota,Fortuner,"Transmission oil issue, Worn clutch plates, Gearbox damage",Inspect gearbox and transmission oil,critical,25457,10910,36368,169448
+steering hard,Toyota,Fortuner,"Low steering fluid, Steering pump issue, Belt damage",Inspect steering system and refill fluid,medium,6272,2688,8961,44536
+fuel consumption high,Toyota,Fortuner,"Dirty injectors, Sensor malfunction, Clogged air filter",Clean injectors and inspect sensors,low,4566,1956,6523,25263
+engine overheating,Kia,Sportage,"Low coolant, Radiator blockage, Thermostat failure, Cooling fan issue","Inspect radiator, coolant and thermostat",high,9620,4122,13743,56041
+battery dead,Kia,Sportage,"Weak battery, Alternator issue, Loose terminals",Replace battery and inspect alternator,low,10759,4611,15370,39437
+ac not cooling,Kia,Sportage,"Low AC gas, Compressor issue, Blocked condenser",Refill AC gas and inspect compressor,medium,7888,3381,11270,60993
+brakes not working,Kia,Sportage,"Brake oil leakage, Worn brake pads, Master cylinder issue",Inspect brake system and replace damaged parts,critical,11051,4736,15788,68618
+engine knocking,Kia,Sportage,"Low engine oil, Damaged pistons, Poor fuel quality",Inspect engine internally and replace damaged components,critical,25981,11134,37116,154855
+gear slipping,Kia,Sportage,"Transmission oil issue, Worn clutch plates, Gearbox damage",Inspect gearbox and transmission oil,critical,26749,11463,38213,170401
+steering hard,Kia,Sportage,"Low steering fluid, Steering pump issue, Belt damage",Inspect steering system and refill fluid,medium,5101,2186,7288,44875
+fuel consumption high,Kia,Sportage,"Dirty injectors, Sensor malfunction, Clogged air filter",Clean injectors and inspect sensors,low,3913,1677,5591,28010
+engine overheating,Kia,Picanto,"Low coolant, Radiator blockage, Thermostat failure, Cooling fan issue","Inspect radiator, coolant and thermostat",high,6295,2698,8994,29646
+battery dead,Kia,Picanto,"Weak battery, Alternator issue, Loose terminals",Replace battery and inspect alternator,low,6825,2925,9751,26752
+ac not cooling,Kia,Picanto,"Low AC gas, Compressor issue, Blocked condenser",Refill AC gas and inspect compressor,medium,3766,1614,5381,33392
+brakes not working,Kia,Picanto,"Brake oil leakage, Worn brake pads, Master cylinder issue",Inspect brake system and replace damaged parts,critical,7038,3016,10055,44929
+engine knocking,Kia,Picanto,"Low engine oil, Damaged pistons, Poor fuel quality",Inspect engine internally and replace damaged components,critical,16031,6870,22902,90475
+gear slipping,Kia,Picanto,"Transmission oil issue, Worn clutch plates, Gearbox damage",Inspect gearbox and transmission oil,critical,14955,6409,21365,94778
+steering hard,Kia,Picanto,"Low steering fluid, Steering pump issue, Belt damage",Inspect steering system and refill fluid,medium,4820,2065,6886,29570
+fuel consumption high,Kia,Picanto,"Dirty injectors, Sensor malfunction, Clogged air filter",Clean injectors and inspect sensors,low,4122,1766,5889,17481
+engine overheating,Hyundai,Elantra,"Low coolant, Radiator blockage, Thermostat failure, Cooling fan issue","Inspect radiator, coolant and thermostat",high,9548,4092,13641,48421
+battery dead,Hyundai,Elantra,"Weak battery, Alternator issue, Loose terminals",Replace battery and inspect alternator,low,10196,4370,14567,44988
+ac not cooling,Hyundai,Elantra,"Low AC gas, Compressor issue, Blocked condenser",Refill AC gas and inspect compressor,medium,7226,3097,10324,57242
+brakes not working,Hyundai,Elantra,"Brake oil leakage, Worn brake pads, Master cylinder issue",Inspect brake system and replace damaged parts,critical,10857,4653,15511,74561
+engine knocking,Hyundai,Elantra,"Low engine oil, Damaged pistons, Poor fuel quality",Inspect engine internally and replace damaged components,critical,27039,11588,38628,153064
+gear slipping,Hyundai,Elantra,"Transmission oil issue, Worn clutch plates, Gearbox damage",Inspect gearbox and transmission oil,critical,26961,11555,38517,171338
+steering hard,Hyundai,Elantra,"Low steering fluid, Steering pump issue, Belt damage",Inspect steering system and refill fluid,medium,6997,2999,9997,44796
+fuel consumption high,Hyundai,Elantra,"Dirty injectors, Sensor malfunction, Clogged air filter",Clean injectors and inspect sensors,low,5574,2388,7963,30965
+engine overheating,Hyundai,Tucson,"Low coolant, Radiator blockage, Thermostat failure, Cooling fan issue","Inspect radiator, coolant and thermostat",high,9134,3914,13049,52807
+battery dead,Hyundai,Tucson,"Weak battery, Alternator issue, Loose terminals",Replace battery and inspect alternator,low,10250,4392,14643,41965
+ac not cooling,Hyundai,Tucson,"Low AC gas, Compressor issue, Blocked condenser",Refill AC gas and inspect compressor,medium,7209,3090,10300,61990
+brakes not working,Hyundai,Tucson,"Brake oil leakage, Worn brake pads, Master cylinder issue",Inspect brake system and replace damaged parts,critical,11547,4948,16496,70357
+engine knocking,Hyundai,Tucson,"Low engine oil, Damaged pistons, Poor fuel quality",Inspect engine internally and replace damaged components,critical,26119,11194,37314,152043
+gear slipping,Hyundai,Tucson,"Transmission oil issue, Worn clutch plates, Gearbox damage",Inspect gearbox and transmission oil,critical,26089,11181,37271,168811
+steering hard,Hyundai,Tucson,"Low steering fluid, Steering pump issue, Belt damage",Inspect steering system and refill fluid,medium,7000,3000,10000,45805
+fuel consumption high,Hyundai,Tucson,"Dirty injectors, Sensor malfunction, Clogged air filter",Clean injectors and inspect sensors,low,4446,1905,6352,31221

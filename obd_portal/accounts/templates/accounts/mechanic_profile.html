@@ -1,0 +1,52 @@
+{% extends 'accounts/base.html' %}
+
+{% block content %}
+<div class="min-h-[calc(100vh-56px)] bg-gray-950 text-white flex items-center justify-center px-4 py-10">
+
+    <div class="w-full max-w-lg bg-gradient-to-br from-gray-900/90 to-gray-800/80 
+                backdrop-blur-lg border border-gray-700/60 rounded-2xl p-8 shadow-2xl">
+
+        <h2 class="text-3xl font-bold text-center mb-6">
+            <span class="text-cyan-400">Mechanic</span> Profile
+        </h2>
+
+        <!-- Basic info -->
+        <div class="mb-6">
+            <p class="text-sm text-gray-300">
+                <span class="font-semibold text-gray-200">Name:</span> {{ mechanic.username }}
+            </p>
+            <p class="text-sm text-gray-300 mt-1">
+                <span class="font-semibold text-gray-200">Email:</span> {{ mechanic.email }}
+            </p>
+        </div>
+
+        <!-- Form -->
+        <form method="POST" class="space-y-5">
+            {% csrf_token %}
+
+            <div>
+                <label class="block text-sm text-gray-300 mb-1">
+                    Years of Experience
+                </label>
+                <input type="number"
+                       name="years_experience"
+                       value="{{ form.years_experience.value }}"
+                       class="w-full px-4 py-2 rounded-lg bg-gray-800 border border-gray-700 
+                              text-white focus:outline-none focus:ring-2 focus:ring-cyan-400
+                              transition shadow-inner">
+            </div>
+
+            <button type="submit"
+                    class="w-full py-2 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-black 
+                           font-semibold shadow-md shadow-cyan-500/20 transition">
+                Save Changes
+            </button>
+
+            <a href="{% url 'mechanic_dashboard' %}"
+               class="block text-center mt-3 text-sm text-gray-400 hover:text-cyan-300 transition">
+                ← Back to Dashboard
+            </a>
+        </form>
+    </div>
+</div>
+{% endblock %}

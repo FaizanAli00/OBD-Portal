@@ -1,0 +1,72 @@
+{% extends 'accounts/base.html' %}
+{% block content %}
+
+<div class="h-screen flex items-center justify-center bg-gray-900">
+
+<div class="bg-gray-800 p-8 rounded-lg w-96 text-white">
+
+<h2 class="text-2xl mb-4 text-center">Verify OTP</h2>
+
+<form method="post">
+{% csrf_token %}
+
+<input type="text"
+       name="otp"
+       placeholder="Enter OTP"
+       class="w-full p-2 rounded bg-gray-700 mb-3 text-center tracking-widest text-lg">
+
+<button class="w-full bg-cyan-500 py-2 rounded hover:bg-cyan-400">
+Verify OTP
+</button>
+
+</form>
+
+{% if error %}
+<p class="text-red-400 mt-3 text-center">{{ error }}</p>
+{% endif %}
+
+<!-- Timer -->
+<p class="text-center text-sm mt-3 text-gray-400">
+OTP expires in <span id="timer">05:00</span>
+</p>
+
+<!-- Resend -->
+<div class="text-center mt-3">
+<a href="{% url 'resend_otp' %}"
+   id="resendBtn"
+   class="text-cyan-400 opacity-50 pointer-events-none">
+Resend OTP
+</a>
+</div>
+
+</div>
+</div>
+
+<script>
+
+let time = 300; // 5 minutes
+
+let timer = setInterval(function(){
+
+let minutes = Math.floor(time / 60);
+let seconds = time % 60;
+
+document.getElementById("timer").innerHTML =
+minutes + ":" + (seconds < 10 ? "0" : "") + seconds;
+
+time--;
+
+if(time <= 0){
+clearInterval(timer);
+
+document.getElementById("timer").innerHTML = "Expired";
+
+let btn = document.getElementById("resendBtn");
+btn.classList.remove("opacity-50","pointer-events-none");
+}
+
+},1000)
+
+</script>
+
+{% endblock %}
